@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:19:07.343Z",
+  "updated": "2026-11-30T07:43:09.128Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -8,7 +8,7 @@
   },
   "stats": {
     "paperCount": 125,
-    "citationCount": 626,
+    "citationCount": 634,
     "hIndex": 14,
     "i10Index": 20
   },
@@ -361,7 +361,7 @@
       "doiValue": "10.5151/blucheroa-ojimafusco-04",
       "doiUrl": "https://doi.org/10.5151/blucheroa-ojimafusco-04",
       "url": "https://doi.org/10.5151/blucheroa-ojimafusco-04",
-      "citationCount": 42,
+      "citationCount": 45,
       "type": "book-chapter"
     },
     {
@@ -377,7 +377,7 @@
       "doiValue": null,
       "doiUrl": null,
       "url": "http://www.teoriaepesquisa.ufscar.br/index.php/tp/article/download/32/25",
-      "citationCount": 40,
+      "citationCount": 41,
       "type": "article"
     },
     {
