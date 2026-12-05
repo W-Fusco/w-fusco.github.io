@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:29:57.111Z",
+  "updated": "2026-12-05T07:19:14.484Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "paperCount": 125,
-    "citationCount": 642,
+    "citationCount": 645,
     "hIndex": 14,
-    "i10Index": 20
+    "i10Index": 21
   },
   "publications": [
     {
@@ -346,7 +346,7 @@
       "doiValue": "10.4000/confins.19451",
       "doiUrl": "https://doi.org/10.4000/confins.19451",
       "url": "https://doi.org/10.4000/confins.19451",
-      "citationCount": 51,
+      "citationCount": 52,
       "type": "article"
     },
     {
