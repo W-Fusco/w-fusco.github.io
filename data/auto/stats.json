@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:07:14.114Z",
+  "updated": "2026-12-08T18:12:30.612Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -7,12 +7,27 @@
     "openalexId": "https://openalex.org/A5047853849"
   },
   "stats": {
-    "paperCount": 125,
-    "citationCount": 654,
+    "paperCount": 126,
+    "citationCount": 653,
     "hIndex": 14,
     "i10Index": 21
   },
   "publications": [
+    {
+      "year": 2026,
+      "title": "UNEQUAL OCCUPATIONAL RETURNS TO TERTIARY EDUCATION AMONG LUSOPHONE IMMIGRANTS IN PORTUGAL",
+      "authors": [
+        "Hugo Barbosa",
+        "Wilson Fusco"
+      ],
+      "venue": "ICERI proceedings",
+      "publicationDate": "2026-11-01",
+      "doiValue": "10.21125/iceri.2026.1313",
+      "doiUrl": "https://doi.org/10.21125/iceri.2026.1313",
+      "url": "https://doi.org/10.21125/iceri.2026.1313",
+      "citationCount": 0,
+      "type": "conference-paper"
+    },
     {
       "year": 2026,
       "title": "INFRAESTRUTURA NA EDUCAÇÃO INFANTIL EM PERNAMBUCO: EVIDÊNCIAS A PARTIR DO ÍNDICE DE INFRAESTRUTURA ESCOLAR (IEPE)",
@@ -313,24 +328,6 @@
       "url": "https://doi.org/10.21125/edulearn.2022.2188",
       "citationCount": 0,
       "type": "conference-paper"
-    },
-    {
-      "year": 2022,
-      "title": "Impact of the COVID-19 pandemic on the number of births in Pernambuco Brazil",
-      "authors": [
-        "Heitor Victor Veiga da Costa",
-        "Cristine Vieira do Bonfim",
-        "Wilson Fusco",
-        "Morvan de Melo Moreira",
-        "Fernando M. de Paula Neto"
-      ],
-      "venue": "Geospatial health",
-      "publicationDate": "2022-06-15",
-      "doiValue": "10.4081/gh.2022.1069",
-      "doiUrl": "https://doi.org/10.4081/gh.2022.1069",
-      "url": "https://doi.org/10.4081/gh.2022.1069",
-      "citationCount": 3,
-      "type": "article"
     }
   ],
   "topPublications": [
@@ -346,7 +343,7 @@
       "doiValue": "10.4000/confins.19451",
       "doiUrl": "https://doi.org/10.4000/confins.19451",
       "url": "https://doi.org/10.4000/confins.19451",
-      "citationCount": 53,
+      "citationCount": 52,
       "type": "article"
     },
     {
