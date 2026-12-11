@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:30:57.130Z",
+  "updated": "2026-12-11T23:20:48.536Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -7,7 +7,7 @@
     "openalexId": "https://openalex.org/A5047853849"
   },
   "stats": {
-    "paperCount": 126,
+    "paperCount": 123,
     "citationCount": 658,
     "hIndex": 14,
     "i10Index": 22
@@ -343,7 +343,7 @@
       "doiValue": "10.4000/confins.19451",
       "doiUrl": "https://doi.org/10.4000/confins.19451",
       "url": "https://doi.org/10.4000/confins.19451",
-      "citationCount": 52,
+      "citationCount": 51,
       "type": "article"
     },
     {
@@ -374,7 +374,7 @@
       "doiValue": null,
       "doiUrl": null,
       "url": "http://www.teoriaepesquisa.ufscar.br/index.php/tp/article/download/32/25",
-      "citationCount": 42,
+      "citationCount": 41,
       "type": "article"
     },
     {
