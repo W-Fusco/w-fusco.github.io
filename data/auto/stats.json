@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:00:23.612Z",
+  "updated": "2026-12-13T21:24:17.138Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -8,7 +8,7 @@
   },
   "stats": {
     "paperCount": 123,
-    "citationCount": 660,
+    "citationCount": 661,
     "hIndex": 14,
     "i10Index": 22
   },
