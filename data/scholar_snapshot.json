@@ -3,11 +3,12 @@
   "profileUrl": "https://scholar.google.com/citations?hl=pt-BR&user=2N7kn54AAAAJ",
   "checkedOn": "2026-12-16",
   "checkedAt": "2026-12-16T02:14:45.654Z",
-  "lastAttemptAt": "2026-12-16T02:14:45.654Z",
-  "lastAttemptStatus": "success",
+  "lastAttemptAt": "2026-12-16T17:07:09.757Z",
+  "lastAttemptStatus": "failed",
   "stats": {
     "citationCount": 955,
     "hIndex": 17,
     "i10Index": 32
-  }
+  },
+  "lastAttemptError": "profile: scholar.google.com returned HTTP 403"
 }
