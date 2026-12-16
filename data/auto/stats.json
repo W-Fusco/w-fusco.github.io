@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:27:33.174Z",
+  "updated": "2026-12-16T02:14:45.228Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -343,7 +343,7 @@
       "doiValue": "10.4000/confins.19451",
       "doiUrl": "https://doi.org/10.4000/confins.19451",
       "url": "https://doi.org/10.4000/confins.19451",
-      "citationCount": 51,
+      "citationCount": 52,
       "type": "article"
     },
     {
@@ -393,19 +393,20 @@
       "type": "article"
     },
     {
-      "year": 2015,
-      "title": "Migrações Nordestinas no Século 21 - Um Panorama Recente",
+      "year": 2011,
+      "title": "Migration and social networks — An explanatory multi-evolutionary agent-based model",
       "authors": [
-        "Ricardo Ojima",
+        "Hugo Barbosa",
+        "Fernando Buarque de Lima Neto",
         "Wilson Fusco"
       ],
-      "venue": "book",
-      "publicationDate": "2015-01-01",
-      "doiValue": "10.5151/blucheroa-ojimafusco",
-      "doiUrl": "https://doi.org/10.5151/blucheroa-ojimafusco",
-      "url": "https://doi.org/10.5151/blucheroa-ojimafusco",
+      "venue": "IEEE Symposium on Intelligent Agent (IA)",
+      "publicationDate": "2011-04-01",
+      "doiValue": "10.1109/ia.2011.5953616",
+      "doiUrl": "https://doi.org/10.1109/ia.2011.5953616",
+      "url": "https://doi.org/10.1109/ia.2011.5953616",
       "citationCount": 30,
-      "type": "book"
+      "type": "conference-paper"
     }
   ]
 }

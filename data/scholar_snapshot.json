@@ -1,14 +1,13 @@
 {
   "source": "Google Acadêmico",
   "profileUrl": "https://scholar.google.com/citations?hl=pt-BR&user=2N7kn54AAAAJ",
-  "checkedOn": "2026-12-07",
-  "checkedAt": "2026-12-07T19:07:14.276Z",
-  "lastAttemptAt": "2026-12-15T01:27:33.673Z",
-  "lastAttemptStatus": "failed",
+  "checkedOn": "2026-12-16",
+  "checkedAt": "2026-12-16T02:14:45.654Z",
+  "lastAttemptAt": "2026-12-16T02:14:45.654Z",
+  "lastAttemptStatus": "success",
   "stats": {
-    "citationCount": 949,
+    "citationCount": 955,
     "hIndex": 17,
     "i10Index": 32
-  },
-  "lastAttemptError": "profile: scholar.google.com returned HTTP 403"
+  }
 }
