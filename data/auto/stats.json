@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:55:47.695Z",
+  "updated": "2026-12-30T14:11:49.120Z",
   "source": "OpenAlex",
   "author": {
     "name": "Wilson Fusco",
@@ -8,7 +8,7 @@
   },
   "stats": {
     "paperCount": 123,
-    "citationCount": 677,
+    "citationCount": 681,
     "hIndex": 14,
     "i10Index": 22
   },
@@ -393,19 +393,18 @@
       "type": "article"
     },
     {
-      "year": 2015,
-      "title": "Migrações Nordestinas no Século 21 - Um Panorama Recente",
+      "year": 2012,
+      "title": "Regiões metropolitanas do Nordeste: origens, destinos e retornos de migrantes",
       "authors": [
-        "Ricardo Ojima",
         "Wilson Fusco"
       ],
-      "venue": "book",
-      "publicationDate": "2015-01-01",
-      "doiValue": "10.5151/blucheroa-ojimafusco",
-      "doiUrl": "https://doi.org/10.5151/blucheroa-ojimafusco",
-      "url": "https://doi.org/10.5151/blucheroa-ojimafusco",
-      "citationCount": 30,
-      "type": "book"
+      "venue": "REMHU: Revista Interdisciplinar da Mobilidade Humana",
+      "publicationDate": "2012-12-01",
+      "doiValue": "10.1590/s1980-85852012000200006",
+      "doiUrl": "https://doi.org/10.1590/s1980-85852012000200006",
+      "url": "https://doi.org/10.1590/s1980-85852012000200006",
+      "citationCount": 31,
+      "type": "article"
     }
   ]
 }
